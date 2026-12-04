@@ -1,0 +1,113 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="google-site-verification" content="QEeI4y4RpQt3ZBHgNHdQQVcbSNAbejGnjoKk3--ckPA" />
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rental Car Damage Bill Dispute Tool – photo checklist, evidence-request email, free</title>
+<meta name="description" content="Free tool for car hire damage bills: a pickup and return photo checklist, a dispute email that asks for the scan images, inspection report, repair invoice and fee breakdown, a card-dispute day counter, and official complaint links for the US, UK, EU and Australia. Runs in your browser.">
+<link rel="canonical" href="https://bishoppjay-del.github.io/rental-damage-defence/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rental Damage Defence">
+<meta property="og:title" content="Rental Car Damage Bill Dispute Tool – free checklist and evidence-request email">
+<meta property="og:description" content="Got a surprise damage bill after returning a hire car? Build your photo record, generate an evidence-request email, and find official complaint routes. Free, runs in your browser.">
+<meta property="og:url" content="https://bishoppjay-del.github.io/rental-damage-defence/">
+<meta property="og:image" content="https://bishoppjay-del.github.io/rental-damage-defence/img/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_AU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rental Car Damage Bill Dispute Tool – free checklist and evidence-request email">
+<meta name="twitter:description" content="Got a surprise damage bill after returning a hire car? Build your photo record, generate an evidence-request email, and find official complaint routes. Free, runs in your browser.">
+<meta name="twitter:image" content="https://bishoppjay-del.github.io/rental-damage-defence/img/og-image.png">
+<link rel="stylesheet" href="css/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Rental Damage Defence","url":"https://bishoppjay-del.github.io/rental-damage-defence/","description":"Free browser tool for car hire damage bills: photo checklist, evidence-request email, card-dispute day counter and official complaint links.","inLanguage":"en","publisher":{"@type":"Organization","name":"Andwat Co","url":"https://tradieguides.com.au/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can a car rental company bill me after I return the car?","acceptedAnswer":{"@type":"Answer","text":"Many rental agreements let the company charge for damage it says happened during your hire, sometimes days or weeks after return. What is allowed depends on your contract and the law where you hired. You can ask for the evidence behind any charge: the scan or inspection images, the inspection report, the repair estimate or invoice, and a breakdown of each fee."}},{"@type":"Question","name":"Should I pay the discount if I pay today?","acceptedAnswer":{"@type":"Answer","text":"That discount is the company's offer, not a rule. Before you pay, consider asking for the evidence behind the charge. If you pay first, you can still raise a dispute in some cases, but the money usually only comes back after a decision. Check with your card issuer."}},{"@type":"Question","name":"Does a card chargeback close other complaint routes?","acceptedAnswer":{"@type":"Answer","text":"It can. The BVRLA (UK) and ECRCS (cross-border Europe) dispute services say on their own sites that they cannot take a complaint where you have already raised it with your bank or card provider. Decide which route to use first."}},{"@type":"Question","name":"Is this legal advice?","acceptedAnswer":{"@type":"Answer","text":"No. This is a free checklist and document generator. It does not give legal advice, does not contact anyone for you, and cannot promise any outcome. Andwat Co is not a law firm and is not affiliated with any car rental company."}}]}]}</script>
+</head><body>
+<header><div class="wrap"><h1>Got a surprise car-hire damage bill?</h1><p>Photo checklist · evidence-request email · card-dispute day counter · official complaint links · free · nothing is uploaded</p></div></header>
+<main class="wrap">
+<div class="notice"><strong>General information only, not legal advice.</strong> No outcome is promised. Andwat Co is not a law firm and is not affiliated with Hertz, Avis, Enterprise, Sixt or any other rental company. Rules differ by country and state. If you caused damage, do not send a letter that says you didn't.</div>
+
+<section id="lists"><h2>1. Photo checklist</h2>
+<p>Do this before you drive away and again at return. It runs in your browser; ticks are saved on this device only.</p>
+<div class="card"><h3>At pickup <span class="count" id="pickCount"></span></h3><ul class="list" id="pickList"></ul></div>
+<div class="card"><h3>At return <span class="count" id="retCount"></span></h3><ul class="list" id="retList"></ul>
+<p class="small">Scanner lot? Reporting by <a href="https://www.investigatetv.com/2026/06/29/rental-car-ai-scanners-flag-alleged-damage-leaving-customers-with-surprise-bills/">InvestigateTV (29 June 2026)</a> describes renters billed after automated scans, one told of damage 17 minutes after drop-off, and a consumer advocate who says dirt or water droplets can be flagged as damage. Ask for the scan report before you leave.</p></div>
+<button type="button" class="sec" id="printLists">Print checklist</button><button type="button" class="sec" id="resetLists">Reset ticks</button>
+</section>
+
+<section id="bill"><h2>2. Already got a bill? Build your evidence-request email</h2>
+<p>Fill in what you know. The email asks for the scan images, the inspection record, the repair invoice and the fee breakdown. It only mentions evidence you tick.</p>
+<form class="card" onsubmit="return false">
+<div class="row"><div><label for="f_name">Your name</label><input id="f_name" type="text" autocomplete="name"></div><div><label for="f_contact">Your email or address for replies</label><input id="f_contact" type="text"></div></div>
+<div class="row"><div><label for="f_company">Rental company</label><input id="f_company" type="text"></div><div><label for="f_country">Country of hire</label><select id="f_country"><option value="">Choose…</option><option>United States</option><option>United Kingdom</option><option>Ireland</option><option>Other EU / EEA country</option><option>Australia</option><option>New Zealand</option><option>Other</option></select></div></div>
+<div class="row"><div><label for="f_agreement">Rental agreement number</label><input id="f_agreement" type="text"></div><div><label for="f_plate">Vehicle registration (if known)</label><input id="f_plate" type="text"></div></div>
+<label for="f_vin">VIN (if shown on your paperwork)</label><input id="f_vin" type="text">
+<div class="row"><div><label for="f_pickup">Pickup date</label><input id="f_pickup" type="date"></div><div><label for="f_ret">Return date</label><input id="f_ret" type="date"></div></div>
+<div class="row"><div><label for="f_billDate">Date you were notified of the charge</label><input id="f_billDate" type="date"></div><div><label for="f_amount">Amount billed</label><input id="f_amount" type="text" inputmode="decimal" placeholder="e.g. 440.00"></div></div>
+<div class="row"><div><label for="f_currency">Currency</label><select id="f_currency"><option value="">(none)</option><option>USD</option><option>GBP</option><option>EUR</option><option>AUD</option><option>NZD</option><option>CAD</option></select></div><div><label for="f_replyDays">Days you will ask them to reply within</label><input id="f_replyDays" type="number" min="1" max="60" value="14"></div></div>
+<label for="f_claimed">What they say is damaged (copy their wording)</label><input id="f_claimed" type="text" placeholder="e.g. rear wheel scuff">
+<label for="f_stance">Where do you stand?</label><select id="f_stance"><option value="deny">I don't believe I caused this damage</option><option value="unsure">I'm not sure, I want to see the evidence</option><option value="partial">I may have caused some damage</option></select>
+<label for="f_paid">Have you paid it?</label><select id="f_paid"><option value="no">No</option><option value="yes">Yes</option></select>
+<div id="paidDateWrap" style="display:none"><label for="f_paidDate">Date paid</label><input id="f_paidDate" type="date"></div>
+<h3>Evidence you really hold (tick only what is true)</h3>
+<label class="chk"><input id="e_pickupPhotos" type="checkbox"><span>Photos or video from pickup</span></label>
+<label class="chk"><input id="e_returnPhotos" type="checkbox"><span>Photos or video from return</span></label>
+<label class="chk"><input id="e_receipt" type="checkbox"><span>A return receipt or closing confirmation that does not record damage</span></label>
+<label class="chk"><input id="e_staffSaid" type="checkbox"><span>A staff member told me at return the car looked fine</span></label>
+<label class="chk"><input id="e_scanner" type="checkbox"><span>The car went through an automated scanning gate at return</span></label>
+</form>
+<h3>Your email</h3>
+<div class="card"><textarea id="letter" aria-label="Generated email" spellcheck="true"></textarea>
+<button type="button" id="copyLetter">Copy</button><button type="button" class="sec" id="dlLetter">Download .txt</button><button type="button" class="sec" id="printLetter">Print</button><span class="small" id="copyMsg"></span>
+<h3>Check before you send</h3><ul class="checks" id="checks"></ul></div>
+<pre id="printCopy"></pre>
+<button type="button" class="sec" id="clearAll">Clear everything saved on this device</button>
+</section>
+
+<section id="card"><h2>3. Card dispute: check the clock with your card issuer</h2>
+<p>Card issuers and card networks set their own time limits, and which date they count from. This panel only counts days. It does not know your deadline.</p>
+<div class="card"><div class="row"><div><label for="c_tx">Date the charge hit your card</label><input id="c_tx" type="date"></div><div><label for="c_st">Date of the statement that showed it (optional)</label><input id="c_st" type="date"></div></div><div id="clockOut" aria-live="polite"></div></div>
+<h3>What official sources say (examples, not your deadline)</h3>
+<ul>
+<li>NSW Government (Australia): chargeback time limits "can vary from 45 to 120 days from the transaction date", so check with your card issuer. <a href="https://www.nsw.gov.au/legal-and-justice/consumer-rights-and-protection/payments-loans-and-debts/credit-and-loans/disputing-card-transactions">Source</a>.</li>
+<li>US Consumer Financial Protection Bureau (credit cards): to protect your rights, send a written billing-error notice within 60 calendar days after the charge appeared on your statement, and check your card agreement. The CFPB also notes you may go through a different process for goods or services that turn out to be defective. <a href="https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-a-charge-on-my-credit-card-bill-en-61/">Source</a>.</li>
+<li>UK Citizens Advice: depending on how you paid, you may use a Section 75 claim (credit card, item over £100 and up to £30,000) or a chargeback, and your card provider may refuse. <a href="https://www.citizensadvice.org.uk/consumer/somethings-gone-wrong-with-a-purchase/getting-your-money-back-if-you-paid-by-card-or-paypal/">Source</a>.</li>
+<li>Australian Financial Complaints Authority: card scheme rules set time limits that vary, and a chargeback "does not guarantee" a refund. <a href="https://www.afca.org.au/about-afca/publications/factsheet-chargebacks">Source</a>.</li>
+</ul>
+<div class="notice"><strong>Order matters.</strong> The UK's BVRLA dispute service says it cannot take a complaint where you have "raised the matter with another ADR service or an investigation via your bank/credit card provider". The cross-border European ECRCS says the same. <a href="https://www.bvrla.co.uk/home/consumer-advice/making-a-complaint-adr/adr-procedures">BVRLA FAQs</a> · <a href="https://www.ecrcs.com/home/faqs">ECRCS FAQs</a>. A card chargeback can therefore close some free UK and EU complaint routes. Decide which route to use first, and ask your card issuer how a dispute interacts with other complaints.</div>
+</section>
+
+<section id="routes"><h2>4. Official complaint routes</h2>
+<p>Every rental company has its own complaints process. Most official schemes want you to finish that first and keep the company's final written response.</p>
+<div class="card region"><h3>United States</h3><ul>
+<li><a href="https://reportfraud.ftc.gov/">FTC ReportFraud</a>: report a company or business practice. The FTC says it does not resolve individual reports.</li>
+<li><a href="https://www.usa.gov/state-consumer">State consumer protection offices (USAGov)</a>: find your state's office, which can help with complaints against businesses.</li>
+<li><a href="https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-a-charge-on-my-credit-card-bill-en-61/">CFPB: how to dispute a credit card charge</a>.</li></ul>
+<h3>United Kingdom</h3><ul>
+<li><a href="https://www.bvrla.co.uk/home/consumer-advice/making-a-complaint-adr">BVRLA complaints and free ADR service</a>: for a UK hire from a BVRLA member, after the company's final response, within 12 months (per its FAQs).</li>
+<li><a href="https://www.citizensadvice.org.uk/consumer/somethings-gone-wrong-with-a-purchase/getting-your-money-back-if-you-paid-by-card-or-paypal/">Citizens Advice: getting your money back if you paid by card</a> (Section 75 and chargeback).</li></ul>
+<h3>European Union</h3><ul>
+<li><a href="https://www.ecrcs.com/">European Car Rental Conciliation Service (ECRCS)</a>: cross-border rentals within Europe with participating companies, for EU or UK residents, after the company's final decision, within 12 months (per its FAQs).</li>
+<li><a href="https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/resolve-your-consumer-complaint/european-consumer-centres-network-ecc-net_en">European Consumer Centres Network</a>: contact the centre in the country where you live.</li>
+<li><a href="https://europa.eu/youreurope/citizens/travel/driving-abroad/car-rental-abroad/index_en.htm">Your Europe: hiring a car in another EU country</a>.</li></ul>
+<h3>Australia</h3><ul>
+<li><a href="https://www.accc.gov.au/consumers/problem-with-a-product-or-service-you-bought/where-to-go-for-consumer-help">ACCC: where to go for consumer help</a>: lists your state or territory fair trading agency. The ACCC says it does not resolve individual complaints.</li>
+<li><a href="https://www.nsw.gov.au/legal-and-justice/consumer-rights-and-protection/payments-loans-and-debts/credit-and-loans/disputing-card-transactions">NSW Government: disputing card transactions</a>.</li>
+<li><a href="https://www.afca.org.au/make-a-complaint">AFCA</a>: free complaints service for disputes with your bank or card provider, including how it handled a chargeback.</li></ul>
+<p class="small">Both the BVRLA and ECRCS say they do not assess repair method or cost, and ECRCS and BVRLA say they cannot take a case where court proceedings have started or you have already raised it with your bank or card provider.</p></div>
+</section>
+
+<section id="faq"><h2>Questions</h2>
+<h3>Can a rental company bill me after I return the car?</h3><p>Many rental agreements let the company charge for damage it says happened during your hire, sometimes days or weeks after return. What is allowed depends on your contract and the law where you hired. You can ask for the evidence behind any charge.</p>
+<h3>Should I pay the discount if I pay today?</h3><p>That discount is the company's offer, not a rule. Before you pay, consider asking for the evidence. If you pay first, you can still raise a dispute in some cases, but the money usually only comes back after a decision (the CFPB says this for US credit cards). Check with your card issuer.</p>
+<h3>What if I did cause the damage?</h3><p>Do not claim it was already there. The honest path is to ask for the invoice and the fee breakdown, check whether your own cover applies (card rental cover, travel insurance, your car policy), and pay what is fair. The "I may have caused some damage" option in the email builder is for this.</p>
+<h3>Where does my data go?</h3><p>Nowhere. This page has no server and no uploads. What you type stays in your browser and, if you leave this page open, in this device's local storage. Use "Clear everything" to wipe it.</p>
+</section>
+
+<div class="cta"><h2 style="color:#fff">Want the full system? Rental Damage Defence Kit – A$19</h2>
+<p>PDF guide (scanner lots, "pay today" pressure, reading a damage report, collections, own-cover checks), five editable Word letters (evidence request, follow-up, card dispute, collections response, insurance cover letter), and an Excel workbook for your photo log, contact log, fee breakdown and deadlines. Instant download, no percentage of any refund.</p>
+<a class="btn buy" id="buy" href="https://payhip.com/Andwatco?utm_source=rental-damage-defence&utm_medium=cta">Get the kit – A$19</a>
+<p class="small" style="color:#c5cdd8">No outcome is promised. Not legal advice.</p></div>
+</main>
+<footer class="wrap"><p>General information only, not legal advice. Rental contracts, consumer law and card rules differ by country and state, and change. Nothing here promises a refund, a waived charge or any other outcome. Not affiliated with any car rental company. If the damage is your responsibility, document it and check your insurance rather than disputing it.</p>
+<p>Sources used on this page: <a href="https://www.investigatetv.com/2026/06/29/rental-car-ai-scanners-flag-alleged-damage-leaving-customers-with-surprise-bills/">InvestigateTV</a> · <a href="https://viewfromthewing.com/hertz-turns-ai-loose-on-renters-billing-5x-more-customers-for-minor-nicks-and-scrapes-and-its-spreading-fast/">View from the Wing (wheel-scuff example)</a> · the official pages linked above.</p>
+<p>More free tools: <a href="https://bishoppjay-del.github.io/flight-delay-claim/?utm_source=rental-damage-defence">Flight delay calculator</a> · <a href="https://bishoppjay-del.github.io/bond-defence/?utm_source=rental-damage-defence">Rental bond checker</a> · <a href="https://bishoppjay-del.github.io/energy-bill-decoder/?utm_source=rental-damage-defence">Energy bill decoder</a></p>
+<p>© 2026 Andwat Co (ABN 77 173 994 186), Brisbane. Instant download products, no support line.</p></footer>
+<script src="js/letter.js"></script><script src="js/app.js"></script></body></html>
